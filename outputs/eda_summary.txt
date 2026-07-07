@@ -1,0 +1,3 @@
+Overall attrition rate: 16.1%
+Highest attrition department: Sales
+Attrition rate - OverTime Yes: 30.5%, No: 10.4%
